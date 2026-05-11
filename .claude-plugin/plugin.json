@@ -1,0 +1,18 @@
+{
+  "name": "aiwff",
+  "description": "Fleet-aware worker dispatch helpers for Claude Code. Adds slash commands for listing, spawning, and managing AIWFF worker sessions from any Claude Code project.",
+  "version": "0.1.0",
+  "author": {
+    "name": "zaxardery8011-design"
+  },
+  "homepage": "https://github.com/zaxardery8011-design/aiwff-claude-plugin",
+  "repository": "https://github.com/zaxardery8011-design/aiwff-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "aiwff",
+    "workers",
+    "dispatch",
+    "fleet",
+    "powershell"
+  ]
+}
